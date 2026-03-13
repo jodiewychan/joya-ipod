@@ -53,7 +53,7 @@ const CATALOGUE = {
     ],
   },
   singles2024: {
-    label: "Singles · 2024", subtitle: "Birds of a Feather, Fireflies + more",
+    label: "Singles \u00b7 2024", subtitle: "Birds of a Feather, Fireflies + more",
     tracks: [
       { label: "Birds of a Feather", spotifyId: "4DG3IzN5U3inciYBjO2bms", duration: "2:15" },
       { label: "Fireflies", spotifyId: "26BGPHSmjchqcViaelHuJj", duration: "3:10" },
@@ -72,7 +72,7 @@ const CATALOGUE = {
     ],
   },
   sheisJoya: {
-    label: "She Is Joya", subtitle: "EP · 2023 · 6 songs",
+    label: "She Is Joya", subtitle: "EP \u00b7 2023 \u00b7 6 songs",
     tracks: [
       { label: "Credit", spotifyId: "62KkYxRI9GVPQRklRPL6Gn", duration: "2:41" },
       { label: "Lost Boy, Lost City", spotifyId: "1Aghtva82124tKNSphTfAE", duration: "2:23" },
@@ -107,26 +107,19 @@ const MUSIC_MENU = [
   { label: "Early Singles", key: "early" },
 ];
 
-const VISUALS = [
-  { label: "what if it all works out? \u2014 ERA 03", bg: "linear-gradient(135deg,#1A0D04,#4A2510,#8B4520)", text: "WIIAW" },
-  { label: "AFTERGLOW EP \u00b7 2025", bg: "linear-gradient(135deg,#1A0810,#4A2535,#C4728A)", text: "AFTERGLOW" },
-  { label: "She Is Joya EP \u00b7 2023", bg: "linear-gradient(135deg,#0A100A,#1A2818,#4A6840)", text: "SHE IS JOYA" },
-  { label: "Like Snow \u00b7 2024", bg: "linear-gradient(135deg,#0A1020,#1A2848,#6888C8)", text: "LIKE SNOW" },
-];
-
 const WORDS = {
   en: [
     "Lately, I've been thinking about what songs mean to me.",
-    "Sometimes, they're a time travel capsule taking me to a particular place, scent, moment — like the backseat of my parents' 7 seater on the weekends where Gene Kelly's Singing in the Rain, Carole King, and Fool's Garden's Lemon Tree, to the Bee Gees, the Beatles' Strawberry Fields, would evoke emotions I didn't have the vocabulary for yet. Why some songs would immediately create this sense of ache that I craved when later in my life I felt my first heartache.",
-    "Other times, songs would be my escape — or a way to feel like I'm experiencing what someone else has so intimately that we end up with the same words and sounds for it. And at the same time, a place for exploration, adventure, rebellion. Something both for myself and something to share with the people I love, one earbud each.",
+    "Sometimes, they're a time travel capsule taking me to a particular place, scent, moment \u2014 like the backseat of my parents' 7 seater on the weekends where Gene Kelly's Singing in the Rain, Carole King, and Fool's Garden's Lemon Tree, to the Bee Gees, the Beatles' Strawberry Fields, would evoke emotions I didn't have the vocabulary for yet. Why some songs would immediately create this sense of ache that I craved when later in my life I felt my first heartache.",
+    "Other times, songs would be my escape \u2014 or a way to feel like I'm experiencing what someone else has so intimately that we end up with the same words and sounds for it. And at the same time, a place for exploration, adventure, rebellion. Something both for myself and something to share with the people I love, one earbud each.",
     "Most of my next body of work was written just before my baby girl arrived. The world was (and still is, honestly) a lot, with more loud and frightening news by the day, with the sense of it all being mostly out of my hands.",
-    "Just short of being paralyzed, I turned again to songs and songwriting to process all these big thoughts and came to a conclusion — for now — that if I can't fix the big things, what I can do is turn toward the small ones immediately in front of me. Specifically the people around me, staying present, watching the leaves go green then yellow, choosing acts of love I could actually control — calling a friend, texting them when I think of them, a thoughtful gift... all of these things which sound obvious until they aren't.",
+    "Just short of being paralyzed, I turned again to songs and songwriting to process all these big thoughts and came to a conclusion \u2014 for now \u2014 that if I can't fix the big things, what I can do is turn toward the small ones immediately in front of me. Specifically the people around me, staying present, watching the leaves go green then yellow, choosing acts of love I could actually control \u2014 calling a friend, texting them when I think of them, a thoughtful gift... all of these things which sound obvious until they aren't.",
     "Choosing to be hopeful, choosing to love felt like the best possible act of rebellion I could have, in a world that threatened to paralyse and encourage fewer open hearts.",
     "My favorite part of watching live music, besides witnessing the artists in their element, is watching people at those concerts, including my own. Music does something in a room that I've seen little of elsewhere.",
-    "Strangers singing to each other, protecting each other for a little while, hearts open, exchanging a moment of connection — people who on the streets may have been annoyed at a stranger being so close on the MTR, not minding they're standing side by side because they're joined together by some invisible force that that moment creates.",
+    "Strangers singing to each other, protecting each other for a little while, hearts open, exchanging a moment of connection \u2014 people who on the streets may have been annoyed at a stranger being so close on the MTR, not minding they're standing side by side because they're joined together by some invisible force that that moment creates.",
     "I've felt it and that's what I keep chasing in everything I write. That's the whole point.",
-    "Afterglow was an internal exploration of my inner world. The upcoming songs are about navigating the messy middle — in our lives and in the messy external world.",
-    "— j",
+    "Afterglow was an internal exploration of my inner world. The upcoming songs are about navigating the messy middle \u2014 in our lives and in the messy external world.",
+    "\u2014 j",
   ],
   zh: [
     "\u6700\u8fd1\uff0c\u6211\u4e00\u76f4\u5728\u601d\u8003\uff0c\u6b4c\u66f2\u5c0d\u6211\u4f86\u8aaa\u610f\u5473\u8457\u4ec0\u9ebc\u3002",
@@ -139,7 +132,7 @@ const WORDS = {
     "\u964d\u751f\u4eba\u5f7c\u6b4c\u5531\uff0c\u66ab\u6642\u5b88\u8b77\u8457\u5c0d\u65b9\uff0c\u5fc3\u6254\u654e\u958b\uff0c\u4ea4\u63db\u4e00\u500b\u9023\u7d50\u7684\u77ac\u9593\u2014\u2014\u90a3\u4e9b\u5728\u8857\u4e0a\u53ef\u80fd\u56e0\u70ba\u5730\u9435\u88e1\u964d\u751f\u4eba\u9760\u5f97\u592a\u8fd1\u800c\u611f\u5230\u714c\u71e5\u7684\u4eba\uff0c\u6b64\u523b\u537b\u6beb\u4e0d\u4ecb\u610f\u80a9\u4e26\u80a9\u7ad9\u8457\uff0c\u56e0\u70ba\u4ed6\u5011\u88ab\u90a3\u500b\u77ac\u9593\u6240\u5275\u9020\u7684\u67d0\u7a2e\u7121\u5f62\u529b\u91cf\u9023\u7d50\u5728\u4e00\u8d77\u3002",
     "\u6211\u611f\u53d7\u904e\u90a3\u7a2e\u529b\u91cf\uff0c\u90a3\u5c31\u662f\u6211\u5728\u6bcf\u9996\u6b4c\u88e1\u4e0d\u65b7\u8ffd\u5bdb\u7684\u6771\u897f\u3002\u9019\u5c31\u662f\u5168\u90e8\u7684\u610f\u7fa9\u6240\u5728\u3002",
     "\u300aAfterglow\u300b\u662f\u4e00\u6b21\u5c0d\u6211\u5167\u5fc3\u4e16\u754c\u7684\u63a2\u7d22\u3002\u800c\u5373\u5c07\u5230\u4f86\u7684\u6b4c\u66f2\uff0c\u662f\u95dc\u65bc\u5982\u4f55\u5728\u6df7\u4e82\u7684\u4e2d\u9593\u5730\u5e36\u524d\u884c\u2014\u2014\u5728\u6211\u5011\u7684\u751f\u6d3b\u4e2d\uff0c\u4e5f\u5728\u6df7\u4e82\u7684\u5916\u90e8\u4e16\u754c\u4e2d\u3002",
-    "— j",
+    "\u2014 j",
   ],
 };
 
@@ -200,38 +193,87 @@ function MenuList({ items, idx, T }) {
   );
 }
 
-function NowPlaying({ track, T, isPlaying }) {
+// Fetches cover art + metadata from Spotify oEmbed (no auth needed, public)
+function useTrackMeta(spotifyId) {
+  const [meta, setMeta] = useState(null);
+  useEffect(() => {
+    if (!spotifyId) return;
+    setMeta(null);
+    const url = `https://open.spotify.com/oembed?url=https://open.spotify.com/track/${spotifyId}`;
+    fetch(url)
+      .then(r => r.json())
+      .then(d => setMeta({ title: d.title, artist: d.provider_name || "JOYA", thumb: d.thumbnail_url }))
+      .catch(() => setMeta({ title: null, artist: "JOYA", thumb: null }));
+  }, [spotifyId]);
+  return meta;
+}
+
+function NowPlaying({ track, T }) {
+  const meta = useTrackMeta(track?.spotifyId);
   const [shared, setShared] = useState(false);
+
   async function doShare() {
-    const url = "https://ipod.sheisjoya.com";
+    const url = `https://open.spotify.com/track/${track?.spotifyId}`;
     const text = `listening to ${track?.label} by JOYA`;
     try {
-      if (navigator.share) { await navigator.share({ title: "JOYA · listen", text, url }); }
+      if (navigator.share) { await navigator.share({ title: "JOYA", text, url }); }
       else { await navigator.clipboard.writeText(`${text} ${url}`); }
       setShared(true); setTimeout(() => setShared(false), 2000);
     } catch (e) {}
   }
+
+  // Parse title/artist from oEmbed title (format: "Track Name by Artist")
+  const displayTitle = track?.label || "";
+  const displayArtist = "JOYA";
+
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", overflow: "hidden" }}>
-      <div style={{ padding: "5px 5px 3px" }}>
-        <iframe
-          src={`https://open.spotify.com/embed/track/${track.spotifyId}?utm_source=generator&theme=0`}
-          width="100%" height="52" frameBorder="0"
-          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-          loading="lazy"
-          style={{ borderRadius: 6, border: "none", display: "block" }}
-        />
+      {/* Cover art */}
+      <div style={{ position: "relative", width: "100%", height: 88, flexShrink: 0, overflow: "hidden" }}>
+        {meta?.thumb ? (
+          <img
+            src={meta.thumb}
+            alt={displayTitle}
+            style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+          />
+        ) : (
+          <div style={{
+            width: "100%", height: "100%",
+            background: `linear-gradient(135deg, ${T.screenTint}44, ${T.screenTint}11)`,
+            display: "flex", alignItems: "center", justifyContent: "center",
+          }}>
+            <span style={{ fontSize: 28, opacity: 0.3 }}>♪</span>
+          </div>
+        )}
+        {/* gradient overlay for text legibility */}
+        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.75) 100%)" }} />
+        {/* track info over image */}
+        <div style={{ position: "absolute", bottom: 6, left: 8, right: 8 }}>
+          <div style={{ fontFamily: "'DM Sans',sans-serif", fontSize: 10, fontWeight: 600, color: "#fff", lineHeight: 1.2, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{displayTitle}</div>
+          <div style={{ fontFamily: "'DM Mono',monospace", fontSize: 7.5, color: "rgba(255,255,255,0.6)", marginTop: 1, letterSpacing: "0.06em" }}>{displayArtist}</div>
+        </div>
       </div>
-      <div style={{ padding: "0 5px 4px", display: "flex", flexDirection: "column", gap: 3 }}>
-        <div style={{ fontFamily: "'DM Mono',monospace", fontSize: 7.5, color: "rgba(255,255,255,0.35)", textAlign: "center", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{track.label}</div>
-        <a href="https://play.sheisjoya.com/now" target="_blank" rel="noreferrer"
-          style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "5px 8px", background: T.screenTint, borderRadius: 5 }}>
-          <span style={{ fontSize: 9, color: "#fff", fontFamily: "'DM Mono',monospace", letterSpacing: "0.07em", fontWeight: 600 }}>+ follow joya everywhere</span>
+
+      {/* Actions */}
+      <div style={{ padding: "6px 6px 4px", display: "flex", flexDirection: "column", gap: 3, flex: 1 }}>
+        {/* Primary CTA */}
+        <a href={`https://open.spotify.com/track/${track?.spotifyId}`} target="_blank" rel="noreferrer"
+          style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 5, padding: "6px 8px", background: "#1DB954", borderRadius: 5, textDecoration: "none" }}>
+          <span style={{ fontSize: 11 }}>▶</span>
+          <span style={{ fontSize: 8.5, color: "#fff", fontFamily: "'DM Mono',monospace", letterSpacing: "0.06em", fontWeight: 600 }}>play on spotify</span>
         </a>
-        <div style={{ display: "flex", gap: 3 }}>
-          <a href={`https://open.spotify.com/track/${track.spotifyId}`} target="_blank" rel="noreferrer"
-            style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", padding: "4px", background: "rgba(255,255,255,0.05)", borderRadius: 4 }}>
-            <span style={{ fontSize: 7.5, color: "rgba(255,255,255,0.4)", fontFamily: "'DM Mono',monospace" }}>open in spotify ↗</span>
+
+        {/* Secondary links */}
+        <a href="https://music.apple.com/search#q=joya" target="_blank" rel="noreferrer"
+          style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "4px", background: "rgba(255,255,255,0.06)", borderRadius: 4, textDecoration: "none" }}>
+          <span style={{ fontSize: 7.5, color: "rgba(255,255,255,0.45)", fontFamily: "'DM Mono',monospace" }}>open in apple music ↗</span>
+        </a>
+
+        {/* Follow + Share row */}
+        <div style={{ display: "flex", gap: 3, marginTop: 1 }}>
+          <a href="https://play.sheisjoya.com/now" target="_blank" rel="noreferrer"
+            style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", padding: "4px", background: `${T.screenTint}33`, borderRadius: 4, textDecoration: "none" }}>
+            <span style={{ fontSize: 7.5, color: T.screenTint, fontFamily: "'DM Mono',monospace", fontWeight: 600 }}>+ follow joya</span>
           </a>
           <button onClick={doShare}
             style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", padding: "4px", background: "rgba(255,255,255,0.05)", borderRadius: 4, border: "none", cursor: "pointer" }}>
@@ -246,14 +288,13 @@ function NowPlaying({ track, T, isPlaying }) {
 export default function JoyaIPod() {
   const [themeName, setThemeName] = useState("silver");
   const T = THEMES[themeName];
-  const [era03Unlocked] = useState(false);
+  const [era03Unlocked] = useState(() => new URLSearchParams(window.location.search).get("era03") === "unlocked");
 
-  const nav = useRef({ view: "main", history: [], idx: 0, visualIdx: 0, albumKey: null });
+  const nav = useRef({ view: "main", history: [], idx: 0, albumKey: null });
   const [, rerender] = useState(0);
   const tick = () => rerender(n => n + 1);
 
   const [track, setTrack] = useState(null);
-  const [isPlaying, setIsPlaying] = useState(false);
   const [lang, setLang] = useState("en");
   const [shuffled, setShuffled] = useState(false);
   const [centerPressed, setCenterPressed] = useState(false);
@@ -267,7 +308,6 @@ export default function JoyaIPod() {
     if (view === "main") return [
       { label: "Message from Joya", to: "words" },
       { label: "Music", to: "music" },
-      { label: "Visuals", to: "visuals" },
       { label: "Follow Joya", to: "follow" },
     ];
     if (view === "music") return MUSIC_MENU.map(m => ({ label: m.label, to: "album", albumKey: m.key }));
@@ -294,7 +334,7 @@ export default function JoyaIPod() {
   function screenTitle() {
     const { view, albumKey } = nav.current;
     if (view === "album" && albumKey) return (CATALOGUE[albumKey]?.label || "").toUpperCase().slice(0, 18);
-    return { main: "JOYA", words: "FROM JOYA", music: "MUSIC", visuals: "VISUALS", follow: "FOLLOW JOYA", nowplaying: "NOW PLAYING" }[view] || "JOYA";
+    return { main: "JOYA", words: "FROM JOYA", music: "MUSIC", follow: "FOLLOW JOYA", nowplaying: "NOW PLAYING" }[view] || "JOYA";
   }
 
   function pushView(to, extra = {}) {
@@ -321,7 +361,6 @@ export default function JoyaIPod() {
     clickAudio(themeName);
     if (navigator.vibrate) navigator.vibrate(8);
     const v = nav.current.view;
-    if (v === "visuals") { nav.current.visualIdx = (nav.current.visualIdx + dir + VISUALS.length) % VISUALS.length; tick(); return; }
     if (v === "words") { if (wordsRef.current) wordsRef.current.scrollTop += dir * 32; return; }
     if (v === "nowplaying") return;
     const menu = getMenu(v);
@@ -339,7 +378,6 @@ export default function JoyaIPod() {
     if (item.track) {
       selectAudio(themeName);
       setTrack(item.trackData);
-      setIsPlaying(true);
       pushView("nowplaying");
       return;
     }
@@ -401,7 +439,7 @@ export default function JoyaIPod() {
     if (Math.sqrt(dx * dx + dy * dy) < 50) return;
     const angle = Math.atan2(dy, dx) * (180 / Math.PI);
     if (angle >= -135 && angle <= -45) goBack();
-    else if (angle >= 45 && angle <= 135) { clickAudio(themeName); setIsPlaying(p => !p); }
+    else if (angle >= 45 && angle <= 135) { clickAudio(themeName); }
     else if (angle > 135 || angle < -135) scroll(-1);
     else scroll(1);
   }
@@ -413,7 +451,7 @@ export default function JoyaIPod() {
     if (dx > 50 && dy < 40) goBack();
   }
 
-  const { view, idx, visualIdx } = nav.current;
+  const { view, idx } = nav.current;
   const currentMenu = getMenu(view);
   const words = WORDS[lang];
 
@@ -421,10 +459,7 @@ export default function JoyaIPod() {
     <div style={{ background: "#D8D4CE", minHeight: "100vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: 24, fontFamily: "'DM Sans',sans-serif" }}>
       <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
       <style>{`
-        @keyframes eq{from{height:2px}to{height:10px}}
         @keyframes pulse{0%,100%{opacity:0.35}50%{opacity:1}}
-        .eqb{animation:eq .55s ease-in-out infinite alternate;animation-play-state:paused}
-        .playing .eqb{animation-play-state:running}
         .np-pulse{animation:pulse 1.8s ease-in-out infinite}
         .words-sc::-webkit-scrollbar{display:none}
         .words-sc{-ms-overflow-style:none;scrollbar-width:none}
@@ -442,6 +477,8 @@ export default function JoyaIPod() {
         <div style={{ width: "100%", borderRadius: 14, padding: 3, boxShadow: `inset 4px 4px 10px ${T.bodyShad},inset -3px -3px 8px ${T.bodyShadLight}` }}>
           <div style={{ width: "100%", height: 176, borderRadius: 11, overflow: "hidden", boxShadow: "inset 0 2px 6px rgba(0,0,0,0.5)" }}>
             <div style={{ width: "100%", height: "100%", background: T.screenBg, display: "flex", flexDirection: "column", overflow: "hidden" }}>
+
+              {/* Status bar */}
               <div style={{ background: `${T.screenTint}22`, borderBottom: `1px solid ${T.screenTint}33`, padding: "3px 8px", display: "flex", justifyContent: "space-between", alignItems: "center", flexShrink: 0 }}>
                 <span style={{ fontFamily: "'DM Mono',monospace", fontSize: 8, fontWeight: 500, color: T.screenTint, letterSpacing: "0.1em", textTransform: "uppercase" }}>{screenTitle()}</span>
                 <div style={{ display: "flex", gap: 4, alignItems: "center" }}>
@@ -452,11 +489,11 @@ export default function JoyaIPod() {
                   {view === "words" && (
                     <button onClick={() => setLang(l => l === "en" ? "zh" : "en")}
                       style={{ fontFamily: "'DM Mono',monospace", fontSize: 6.5, color: T.screenTint, background: `${T.screenTint}22`, border: "none", borderRadius: 3, padding: "1px 4px", cursor: "pointer" }}>
-                      {lang === "en" ? "中文" : "EN"}
+                      {lang === "en" ? "\u4e2d\u6587" : "EN"}
                     </button>
                   )}
                   {view === "album" && shuffled && (
-                    <span style={{ fontFamily: "'DM Mono',monospace", fontSize: 6.5, color: T.screenTint }}>⇄</span>
+                    <span style={{ fontFamily: "'DM Mono',monospace", fontSize: 6.5, color: T.screenTint }}>\u21c4</span>
                   )}
                   <div style={{ display: "flex", gap: 2, alignItems: "center" }}>
                     {[1, 1, 1, 0.4].map((o, i) => <div key={i} style={{ width: 2.5, height: 3 + i * 1.5, background: `rgba(255,255,255,${o * 0.65})`, borderRadius: 0.5 }} />)}
@@ -469,19 +506,7 @@ export default function JoyaIPod() {
               <div style={{ height: 1, background: `linear-gradient(90deg,transparent,${T.screenTint}28,transparent)`, flexShrink: 0 }} />
 
               {["main","music","album","follow"].includes(view) && <MenuList items={currentMenu} idx={idx} T={T} />}
-              {view === "nowplaying" && track && <NowPlaying track={track} T={T} isPlaying={isPlaying} />}
-
-              {view === "visuals" && (
-                <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6, padding: 6, position: "relative", overflow: "hidden" }}>
-                  <div style={{ position: "absolute", inset: 0, background: VISUALS[visualIdx].bg, opacity: 0.25 }} />
-                  <div style={{ width: 80, height: 80, borderRadius: 4, background: VISUALS[visualIdx].bg, boxShadow: "0 3px 14px rgba(0,0,0,0.6)", display: "flex", alignItems: "center", justifyContent: "center", position: "relative", overflow: "hidden", flexShrink: 0 }}>
-                    <div style={{ position: "absolute", inset: 0, backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.2'/%3E%3C/svg%3E")`, opacity: 0.7 }} />
-                    <span style={{ fontFamily: "'Playfair Display',serif", fontSize: 10, fontWeight: 900, color: "rgba(255,255,255,0.8)", position: "relative", zIndex: 1, textAlign: "center", padding: 4 }}>{VISUALS[visualIdx].text}</span>
-                  </div>
-                  <div style={{ fontFamily: "'Playfair Display',serif", fontSize: 8, fontStyle: "italic", color: "rgba(255,255,255,0.45)", textAlign: "center", lineHeight: 1.5, position: "relative" }}>{VISUALS[visualIdx].label}</div>
-                  <div style={{ fontFamily: "'DM Mono',monospace", fontSize: 7, color: "rgba(255,255,255,0.2)", letterSpacing: "0.1em", position: "relative" }}>{visualIdx + 1} of {VISUALS.length}</div>
-                </div>
-              )}
+              {view === "nowplaying" && track && <NowPlaying track={track} T={T} />}
 
               {view === "words" && (
                 <div style={{ flex: 1, display: "flex", flexDirection: "column", overflow: "hidden" }}>
@@ -500,7 +525,7 @@ export default function JoyaIPod() {
                     ))}
                     <a href="https://sheisjoya.substack.com" target="_blank" rel="noreferrer"
                       style={{ display: "flex", alignItems: "center", gap: 4, padding: "5px 6px", background: `${T.screenTint}15`, borderRadius: 4, marginTop: 4 }}>
-                      <span style={{ fontFamily: "'DM Mono',monospace", fontSize: 7, color: T.screenTint, letterSpacing: "0.05em" }}>read more on substack ↗</span>
+                      <span style={{ fontFamily: "'DM Mono',monospace", fontSize: 7, color: T.screenTint, letterSpacing: "0.05em" }}>read more on substack \u2197</span>
                     </a>
                   </div>
                 </div>
@@ -509,14 +534,15 @@ export default function JoyaIPod() {
           </div>
         </div>
 
+        {/* Click wheel */}
         <div style={{ width: 220, height: 220, borderRadius: "50%", background: T.bodyBg, boxShadow: `6px 6px 16px ${T.bodyShad},-5px -5px 12px ${T.bodyShadLight}`, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
           <div ref={wheelRef} onPointerDown={onPD} onPointerMove={onPM} onPointerUp={onPU} onPointerCancel={onPU} onClick={onWheelClick}
             style={{ width: 210, height: 210, borderRadius: "50%", background: T.wheelBg, boxShadow: `inset 3px 3px 8px ${T.wheelShad},inset -3px -3px 8px ${T.wheelLight},0 1px 3px rgba(0,0,0,0.15)`, display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", touchAction: "none", position: "relative" }}>
             {[
               { t: "MENU", s: { top: 13, left: "50%", transform: "translateX(-50%)", fontSize: 8.5 } },
-              { t: "▶▶", s: { bottom: 13, left: "50%", transform: "translateX(-50%)", fontSize: 11 } },
-              { t: "◀◀", s: { left: 15, top: "50%", transform: "translateY(-50%)", fontSize: 11 } },
-              { t: "▶", s: { right: 17, top: "50%", transform: "translateY(-50%)", fontSize: 13 } },
+              { t: "\u25b6\u25b6", s: { bottom: 13, left: "50%", transform: "translateX(-50%)", fontSize: 11 } },
+              { t: "\u25c0\u25c0", s: { left: 15, top: "50%", transform: "translateY(-50%)", fontSize: 11 } },
+              { t: "\u25b6", s: { right: 17, top: "50%", transform: "translateY(-50%)", fontSize: 13 } },
             ].map(({ t, s }) => (
               <span key={t} style={{ position: "absolute", fontFamily: "'DM Mono',monospace", fontWeight: 600, color: T.labelColor, pointerEvents: "none", ...s }}>{t}</span>
             ))}
@@ -552,6 +578,7 @@ export default function JoyaIPod() {
         </div>
       </div>
 
+      {/* Theme switcher */}
       <div style={{ display: "flex", alignItems: "center", gap: 12, marginTop: 20 }}>
         {Object.entries(THEMES).map(([key, theme]) => (
           <button key={key} onClick={() => setThemeName(key)}
@@ -561,7 +588,7 @@ export default function JoyaIPod() {
       </div>
       <div style={{ marginTop: 7, fontFamily: "'DM Mono',monospace", fontSize: 9, color: "rgba(0,0,0,0.25)", letterSpacing: "0.08em" }}>{THEMES[themeName].name.toLowerCase()}</div>
       <div style={{ marginTop: 10, fontFamily: "'DM Mono',monospace", fontSize: 8, color: "rgba(0,0,0,0.18)", letterSpacing: "0.04em", textAlign: "center", lineHeight: 1.6 }}>
-        ↑↓ scroll · enter select · esc back<br />swipe ← back · hold center to shuffle
+        \u2191\u2193 scroll \u00b7 enter select \u00b7 esc back<br />\u2190 swipe back \u00b7 hold center to shuffle
       </div>
     </div>
   );
