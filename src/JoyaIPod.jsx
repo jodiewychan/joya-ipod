@@ -25,10 +25,10 @@ const THEMES = {
 // To add a new release: update public/releases.json AND add it here as fallback.
 const CATALOGUE_FALLBACK = {
   goodstuff: {
-    label: "Good Stuff", subtitle: "Single · 2026",
+    label: "Good stuff", subtitle: "Single · 2026",
     youtubeId: "9LQPA11jLzY",
     tracks: [
-      { label: "Good Stuff", spotifyId: "5ljUNyhVQtSjJFAjFtrKnf", youtubeId: "9LQPA11jLzY", appleMusicUrl: "https://music.apple.com/search?term=joya+good+stuff", duration: "" },
+      { label: "Good stuff", spotifyId: "5ljUNyhVQtSjJFAjFtrKnf", youtubeId: "9LQPA11jLzY", appleMusicUrl: "https://music.apple.com/search?term=joya+good+stuff", duration: "" },
     ],
   },
   era03: { label: "what if it all works out?", subtitle: "EP · coming 2026", locked: true, tracks: [] },
@@ -106,7 +106,7 @@ const CATALOGUE_FALLBACK = {
 };
 
 const MUSIC_MENU_FALLBACK = [
-  { label: "Good Stuff", key: "goodstuff" },
+  { label: "Good stuff", key: "goodstuff" },
   { label: "what if it all works out?", key: "era03" },
   { label: "Live at PizzaExpress", key: "live" },
   { label: "Live at Soho House", key: "livesoho" },
@@ -251,11 +251,11 @@ function NowPlaying({ track, T }) {
   const meta = useTrackMeta(track?.spotifyId);
   const [shared, setShared] = useState(false);
   const hasVideo = !!track?.youtubeId;
-  // Default to video view when a video is available
-  const [showVideo, setShowVideo] = useState(hasVideo);
+  // Default to info view; user switches to video via the button
+  const [showVideo, setShowVideo] = useState(false);
 
-  // Reset to video view when track changes
-  useEffect(() => { setShowVideo(!!track?.youtubeId); }, [track?.youtubeId]);
+  // Reset to info view when track changes
+  useEffect(() => { setShowVideo(false); }, [track?.youtubeId]);
 
   const spotifyUrl = addUtm(`https://open.spotify.com/track/${track?.spotifyId}`);
   const appleMusicUrl = addUtm(
@@ -283,7 +283,7 @@ function NowPlaying({ track, T }) {
         {/* YouTube embed fills all available space */}
         <div style={{ flex: 1, position: "relative", overflow: "hidden", background: "#000" }}>
           <iframe
-            src={`https://www.youtube.com/embed/${track.youtubeId}?rel=0&modestbranding=1`}
+            src={`https://www.youtube.com/embed/${track.youtubeId}?rel=0&modestbranding=1&autoplay=1`}
             style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: "none" }}
             allowFullScreen
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -489,7 +489,20 @@ export default function JoyaIPod() {
       pushView("nowplaying");
       return;
     }
-    if (item.to === "album") { pushView("album", { albumKey: item.albumKey }); return; }
+    if (item.to === "album") {
+      const album = catalogue[item.albumKey];
+      if (album && !album.locked && album.tracks?.length === 1) {
+        selectAudio(themeName);
+        setTrack(album.tracks[0]);
+        nav.current.history.push(nav.current.view);
+        nav.current.view = "nowplaying";
+        nav.current.idx = 0;
+        tick();
+        return;
+      }
+      pushView("album", { albumKey: item.albumKey });
+      return;
+    }
     if (item.to) { pushView(item.to); return; }
   }
 

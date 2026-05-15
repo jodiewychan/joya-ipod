@@ -1,7 +1,7 @@
 {
   "version": 1,
   "menu": [
-    { "label": "Good Stuff", "key": "goodstuff" },
+    { "label": "Good stuff", "key": "goodstuff" },
     { "label": "what if it all works out?", "key": "era03" },
     { "label": "Live at PizzaExpress", "key": "live" },
     { "label": "Live at Soho House", "key": "livesoho" },
@@ -13,12 +13,12 @@
   ],
   "catalogue": {
     "goodstuff": {
-      "label": "Good Stuff",
+      "label": "Good stuff",
       "subtitle": "Single · 2026",
       "youtubeId": "9LQPA11jLzY",
       "tracks": [
         {
-          "label": "Good Stuff",
+          "label": "Good stuff",
           "spotifyId": "5ljUNyhVQtSjJFAjFtrKnf",
           "youtubeId": "9LQPA11jLzY",
           "appleMusicUrl": "https://music.apple.com/search?term=joya+good+stuff",
