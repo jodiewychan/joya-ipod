@@ -21,88 +21,98 @@ const THEMES = {
   },
 };
 
-const CATALOGUE = {
+// ─── Static fallback catalogue (kept in sync with releases.json) ─────────────
+// To add a new release: update public/releases.json AND add it here as fallback.
+const CATALOGUE_FALLBACK = {
+  goodstuff: {
+    label: "Good Stuff", subtitle: "Single · 2026",
+    youtubeId: "9LQPA11jLzY",
+    tracks: [
+      { label: "Good Stuff", spotifyId: "5ljUNyhVQtSjJFAjFtrKnf", youtubeId: "9LQPA11jLzY", appleMusicUrl: "https://music.apple.com/search?term=joya+good+stuff", duration: "" },
+    ],
+  },
   era03: { label: "what if it all works out?", subtitle: "EP · coming 2026", locked: true, tracks: [] },
   live: {
     label: "Live at PizzaExpress London", subtitle: "Single · 2026",
     tracks: [
-      { label: "Fireflies (Live)", spotifyId: "4TNhEYVS89TphrTHUvfD6F", duration: "3:21" },
-      { label: "Like Snow (Live)", spotifyId: "2brm5Ih3N8ovReUAtQfEBh", duration: "2:57" },
+      { label: "Fireflies (Live)", spotifyId: "4TNhEYVS89TphrTHUvfD6F", appleMusicUrl: "https://music.apple.com/search?term=joya+fireflies+live", duration: "3:21" },
+      { label: "Like Snow (Live)", spotifyId: "2brm5Ih3N8ovReUAtQfEBh", appleMusicUrl: "https://music.apple.com/search?term=joya+like+snow+live", duration: "2:57" },
     ],
   },
   livesoho: {
     label: "Live at Soho House", subtitle: "Single",
     tracks: [
-      { label: "Apocalypse Love Song (Live)", spotifyId: "7w83fUZQN3dJG9nIblBoUJ", duration: "" },
-      { label: "Young Folks (Live)", spotifyId: "4UmzoCOf58mrvQsEol3sP2", duration: "" },
+      { label: "Apocalypse Love Song (Live)", spotifyId: "7w83fUZQN3dJG9nIblBoUJ", appleMusicUrl: "https://music.apple.com/search?term=joya+apocalypse+love+song", duration: "" },
+      { label: "Young Folks (Live)", spotifyId: "4UmzoCOf58mrvQsEol3sP2", appleMusicUrl: "https://music.apple.com/search?term=joya+young+folks", duration: "" },
     ],
   },
   wickedgame: {
     label: "Wicked Game", subtitle: "Single · 2025",
-    tracks: [{ label: "Wicked Game", spotifyId: "5BXIqNb33yb1IiPvmNYvV8", duration: "2:31" }],
+    tracks: [{ label: "Wicked Game", spotifyId: "5BXIqNb33yb1IiPvmNYvV8", appleMusicUrl: "https://music.apple.com/search?term=joya+wicked+game", duration: "2:31" }],
   },
   afterglowEP: {
     label: "AFTERGLOW EP", subtitle: "EP · 2025 · 6 songs",
     tracks: [
-      { label: "Afterglow", spotifyId: "6OrqRp6l8Yx9iNeTWa2Br5", duration: "2:08" },
-      { label: "In Between", spotifyId: "5S2UwSvHyy82XA6KdhnPSa", duration: "2:13" },
-      { label: "wish u the best (voice memo)", spotifyId: "38Ad2oOCOwawMSDz5woff1", duration: "1:00" },
-      { label: "Inertia", spotifyId: "5i2ebk1q837ky2fawuM5Ce", duration: "1:10" },
-      { label: "Strings Attached", spotifyId: "3PxBAVoKrF3SwAQqEvzgHC", duration: "2:58" },
-      { label: "Like Snow", spotifyId: "2mYgPULx9QgpxT8FQCUPCx", duration: "2:51" },
+      { label: "Afterglow", spotifyId: "6OrqRp6l8Yx9iNeTWa2Br5", appleMusicUrl: "https://music.apple.com/search?term=joya+afterglow", duration: "2:08" },
+      { label: "In Between", spotifyId: "5S2UwSvHyy82XA6KdhnPSa", appleMusicUrl: "https://music.apple.com/search?term=joya+in+between", duration: "2:13" },
+      { label: "wish u the best (voice memo)", spotifyId: "38Ad2oOCOwawMSDz5woff1", appleMusicUrl: "https://music.apple.com/search?term=joya+wish+u+the+best", duration: "1:00" },
+      { label: "Inertia", spotifyId: "5i2ebk1q837ky2fawuM5Ce", appleMusicUrl: "https://music.apple.com/search?term=joya+inertia", duration: "1:10" },
+      { label: "Strings Attached", spotifyId: "3PxBAVoKrF3SwAQqEvzgHC", appleMusicUrl: "https://music.apple.com/search?term=joya+strings+attached", duration: "2:58" },
+      { label: "Like Snow", spotifyId: "2mYgPULx9QgpxT8FQCUPCx", appleMusicUrl: "https://music.apple.com/search?term=joya+like+snow", duration: "2:51" },
     ],
   },
   singles2024: {
-    label: "Singles \u00b7 2024", subtitle: "Birds of a Feather, Fireflies + more",
+    label: "Singles · 2024", subtitle: "Birds of a Feather, Fireflies + more",
     tracks: [
-      { label: "Birds of a Feather", spotifyId: "4DG3IzN5U3inciYBjO2bms", duration: "2:15" },
-      { label: "Fireflies", spotifyId: "26BGPHSmjchqcViaelHuJj", duration: "3:10" },
-      { label: "For What It's Worth (Mengzy Remix)", spotifyId: "1tQhIopGmBgRSIYBc2a1gm", duration: "3:28" },
-      { label: "Confetti", spotifyId: "1gdGrigcX8XMqs0mIYsxTo", duration: "1:57" },
-      { label: "In Between", spotifyId: "46HV59uHgPKBntPWvVIQdZ", duration: "2:13" },
-      { label: "\u6c89\u7a4d\u5ca9", spotifyId: "7abzorNnx5iI2r4Q7Ash9V", duration: "3:33" },
-      { label: "Strings Attached", spotifyId: "6IMAEIoIOnQX5j5YXyRpaX", duration: "2:58" },
-      { label: "Let's Stay In", spotifyId: "4ez32AQQjqjw4F1hItmqA0", duration: "2:30" },
-      { label: "Like Snow", spotifyId: "2mYgPULx9QgpxT8FQCUPCx", duration: "2:51" },
-      { label: "Credit", spotifyId: "4Q8t1HBOX9lb8QQRcoGK1l", duration: "2:41" },
-      { label: "For What It's Worth", spotifyId: "31hXMEaAU9fZy21oKRzP7H", duration: "4:10" },
-      { label: "If Ever She Goes", spotifyId: "1HJWrsYjZFE27z16TVgoBb", duration: "3:50" },
-      { label: "It's Starting to Rain", spotifyId: "0EwaVbFSx9crgupRCW5ybI", duration: "1:33" },
-      { label: "Lost Boy, Lost City", spotifyId: "2rb8Kwb5bD5uqbdDL1xSd1", duration: "2:23" },
+      { label: "Birds of a Feather", spotifyId: "4DG3IzN5U3inciYBjO2bms", appleMusicUrl: "https://music.apple.com/search?term=joya+birds+of+a+feather", duration: "2:15" },
+      { label: "Fireflies", spotifyId: "26BGPHSmjchqcViaelHuJj", appleMusicUrl: "https://music.apple.com/search?term=joya+fireflies", duration: "3:10" },
+      { label: "For What It's Worth (Mengzy Remix)", spotifyId: "1tQhIopGmBgRSIYBc2a1gm", appleMusicUrl: "https://music.apple.com/search?term=joya+for+what+its+worth+remix", duration: "3:28" },
+      { label: "Confetti", spotifyId: "1gdGrigcX8XMqs0mIYsxTo", appleMusicUrl: "https://music.apple.com/search?term=joya+confetti", duration: "1:57" },
+      { label: "In Between", spotifyId: "46HV59uHgPKBntPWvVIQdZ", appleMusicUrl: "https://music.apple.com/search?term=joya+in+between", duration: "2:13" },
+      { label: "沉積岩", spotifyId: "7abzorNnx5iI2r4Q7Ash9V", appleMusicUrl: "https://music.apple.com/search?term=joya+sedimentary+rock", duration: "3:33" },
+      { label: "Strings Attached", spotifyId: "6IMAEIoIOnQX5j5YXyRpaX", appleMusicUrl: "https://music.apple.com/search?term=joya+strings+attached", duration: "2:58" },
+      { label: "Let's Stay In", spotifyId: "4ez32AQQjqjw4F1hItmqA0", appleMusicUrl: "https://music.apple.com/search?term=joya+lets+stay+in", duration: "2:30" },
+      { label: "Like Snow", spotifyId: "2mYgPULx9QgpxT8FQCUPCx", appleMusicUrl: "https://music.apple.com/search?term=joya+like+snow", duration: "2:51" },
+      { label: "Credit", spotifyId: "4Q8t1HBOX9lb8QQRcoGK1l", appleMusicUrl: "https://music.apple.com/search?term=joya+credit", duration: "2:41" },
+      { label: "For What It's Worth", spotifyId: "31hXMEaAU9fZy21oKRzP7H", appleMusicUrl: "https://music.apple.com/search?term=joya+for+what+its+worth", duration: "4:10" },
+      { label: "If Ever She Goes", spotifyId: "1HJWrsYjZFE27z16TVgoBb", appleMusicUrl: "https://music.apple.com/search?term=joya+if+ever+she+goes", duration: "3:50" },
+      { label: "It's Starting to Rain", spotifyId: "0EwaVbFSx9crgupRCW5ybI", appleMusicUrl: "https://music.apple.com/search?term=joya+its+starting+to+rain", duration: "1:33" },
+      { label: "Lost Boy, Lost City", spotifyId: "2rb8Kwb5bD5uqbdDL1xSd1", appleMusicUrl: "https://music.apple.com/search?term=joya+lost+boy+lost+city", duration: "2:23" },
     ],
   },
   sheisJoya: {
-    label: "She Is Joya", subtitle: "EP \u00b7 2023 \u00b7 6 songs",
+    label: "She Is Joya", subtitle: "EP · 2023 · 6 songs",
     tracks: [
-      { label: "Credit", spotifyId: "62KkYxRI9GVPQRklRPL6Gn", duration: "2:41" },
-      { label: "Lost Boy, Lost City", spotifyId: "1Aghtva82124tKNSphTfAE", duration: "2:23" },
-      { label: "It's Starting to Rain", spotifyId: "2R83ZhASdX7JKHICV77ghf", duration: "1:33" },
-      { label: "If Ever She Goes", spotifyId: "5rQpGHAgk4UPzFRPnLwrrv", duration: "3:50" },
-      { label: "For What It's Worth", spotifyId: "6IjpcPaQ6tn0RbhekWCuqy", duration: "4:10" },
-      { label: "The Villain", spotifyId: "6SPwG3tIxVJG9DffsfAnaS", duration: "2:23" },
+      { label: "Credit", spotifyId: "62KkYxRI9GVPQRklRPL6Gn", appleMusicUrl: "https://music.apple.com/search?term=joya+credit", duration: "2:41" },
+      { label: "Lost Boy, Lost City", spotifyId: "1Aghtva82124tKNSphTfAE", appleMusicUrl: "https://music.apple.com/search?term=joya+lost+boy+lost+city", duration: "2:23" },
+      { label: "It's Starting to Rain", spotifyId: "2R83ZhASdX7JKHICV77ghf", appleMusicUrl: "https://music.apple.com/search?term=joya+its+starting+to+rain", duration: "1:33" },
+      { label: "If Ever She Goes", spotifyId: "5rQpGHAgk4UPzFRPnLwrrv", appleMusicUrl: "https://music.apple.com/search?term=joya+if+ever+she+goes", duration: "3:50" },
+      { label: "For What It's Worth", spotifyId: "6IjpcPaQ6tn0RbhekWCuqy", appleMusicUrl: "https://music.apple.com/search?term=joya+for+what+its+worth", duration: "4:10" },
+      { label: "The Villain", spotifyId: "6SPwG3tIxVJG9DffsfAnaS", appleMusicUrl: "https://music.apple.com/search?term=joya+the+villain", duration: "2:23" },
     ],
   },
   early: {
-    label: "Early Singles", subtitle: "2020\u20132023",
+    label: "Early Singles", subtitle: "2020–2023",
     tracks: [
-      { label: "Waltz with Me This Christmas", spotifyId: "5E99m7fKExWEE5Tprt2CoG", duration: "3:06" },
-      { label: "Put Me at Ease", spotifyId: "0Bgi0LKfXBTZ6E1iq77znw", duration: "3:16" },
-      { label: "Raindrops on Roses", spotifyId: "5lb8t5neiIY8u9SAfNSLxU", duration: "5:30" },
-      { label: "Strongest", spotifyId: "0nWI4hmKSV2GQgx68hn8yO", duration: "4:00" },
-      { label: "Some Things", spotifyId: "3Am13LpMMRULWk6DOHgSWq", duration: "3:41" },
-      { label: "Inevitable", spotifyId: "2gzzBxirdE7ZSepACyRyB4", duration: "3:21" },
-      { label: "I Have Seen the Future (World Oceans Day)", spotifyId: "5EmkvpSpY46lfsmzmzGVXs", duration: "" },
+      { label: "Waltz with Me This Christmas", spotifyId: "5E99m7fKExWEE5Tprt2CoG", appleMusicUrl: "https://music.apple.com/search?term=joya+waltz+with+me+this+christmas", duration: "3:06" },
+      { label: "Put Me at Ease", spotifyId: "0Bgi0LKfXBTZ6E1iq77znw", appleMusicUrl: "https://music.apple.com/search?term=joya+put+me+at+ease", duration: "3:16" },
+      { label: "Raindrops on Roses", spotifyId: "5lb8t5neiIY8u9SAfNSLxU", appleMusicUrl: "https://music.apple.com/search?term=joya+raindrops+on+roses", duration: "5:30" },
+      { label: "Strongest", spotifyId: "0nWI4hmKSV2GQgx68hn8yO", appleMusicUrl: "https://music.apple.com/search?term=joya+strongest", duration: "4:00" },
+      { label: "Some Things", spotifyId: "3Am13LpMMRULWk6DOHgSWq", appleMusicUrl: "https://music.apple.com/search?term=joya+some+things", duration: "3:41" },
+      { label: "Inevitable", spotifyId: "2gzzBxirdE7ZSepACyRyB4", appleMusicUrl: "https://music.apple.com/search?term=joya+inevitable", duration: "3:21" },
+      { label: "I Have Seen the Future (World Oceans Day)", spotifyId: "5EmkvpSpY46lfsmzmzGVXs", appleMusicUrl: "https://music.apple.com/search?term=joya+i+have+seen+the+future", duration: "" },
     ],
   },
 };
 
-const MUSIC_MENU = [
+const MUSIC_MENU_FALLBACK = [
+  { label: "Good Stuff", key: "goodstuff" },
   { label: "what if it all works out?", key: "era03" },
   { label: "Live at PizzaExpress", key: "live" },
   { label: "Live at Soho House", key: "livesoho" },
   { label: "AFTERGLOW EP", key: "afterglowEP" },
   { label: "Wicked Game", key: "wickedgame" },
-  { label: "Singles \u00b7 2024", key: "singles2024" },
+  { label: "Singles · 2024", key: "singles2024" },
   { label: "She Is Joya EP", key: "sheisJoya" },
   { label: "Early Singles", key: "early" },
 ];
@@ -110,31 +120,39 @@ const MUSIC_MENU = [
 const WORDS = {
   en: [
     "Lately, I've been thinking about what songs mean to me.",
-    "Sometimes, they're a time travel capsule taking me to a particular place, scent, moment \u2014 like the backseat of my parents' 7 seater on the weekends where Gene Kelly's Singing in the Rain, Carole King, and Fool's Garden's Lemon Tree, to the Bee Gees, the Beatles' Strawberry Fields, would evoke emotions I didn't have the vocabulary for yet. Why some songs would immediately create this sense of ache that I craved when later in my life I felt my first heartache.",
-    "Other times, songs would be my escape \u2014 or a way to feel like I'm experiencing what someone else has so intimately that we end up with the same words and sounds for it. And at the same time, a place for exploration, adventure, rebellion. Something both for myself and something to share with the people I love, one earbud each.",
+    "Sometimes, they're a time travel capsule taking me to a particular place, scent, moment — like the backseat of my parents' 7 seater on the weekends where Gene Kelly's Singing in the Rain, Carole King, and Fool's Garden's Lemon Tree, to the Bee Gees, the Beatles' Strawberry Fields, would evoke emotions I didn't have the vocabulary for yet. Why some songs would immediately create this sense of ache that I craved when later in my life I felt my first heartache.",
+    "Other times, songs would be my escape — or a way to feel like I'm experiencing what someone else has so intimately that we end up with the same words and sounds for it. And at the same time, a place for exploration, adventure, rebellion. Something both for myself and something to share with the people I love, one earbud each.",
     "Most of my next body of work was written just before my baby girl arrived. The world was (and still is, honestly) a lot, with more loud and frightening news by the day, with the sense of it all being mostly out of my hands.",
-    "Just short of being paralyzed, I turned again to songs and songwriting to process all these big thoughts and came to a conclusion \u2014 for now \u2014 that if I can't fix the big things, what I can do is turn toward the small ones immediately in front of me. Specifically the people around me, staying present, watching the leaves go green then yellow, choosing acts of love I could actually control \u2014 calling a friend, texting them when I think of them, a thoughtful gift... all of these things which sound obvious until they aren't.",
+    "Just short of being paralyzed, I turned again to songs and songwriting to process all these big thoughts and came to a conclusion — for now — that if I can't fix the big things, what I can do is turn toward the small ones immediately in front of me. Specifically the people around me, staying present, watching the leaves go green then yellow, choosing acts of love I could actually control — calling a friend, texting them when I think of them, a thoughtful gift... all of these things which sound obvious until they aren't.",
     "Choosing to be hopeful, choosing to love felt like the best possible act of rebellion I could have, in a world that threatened to paralyse and encourage fewer open hearts.",
     "My favorite part of watching live music, besides witnessing the artists in their element, is watching people at those concerts, including my own. Music does something in a room that I've seen little of elsewhere.",
-    "Strangers singing to each other, protecting each other for a little while, hearts open, exchanging a moment of connection \u2014 people who on the streets may have been annoyed at a stranger being so close on the MTR, not minding they're standing side by side because they're joined together by some invisible force that that moment creates.",
+    "Strangers singing to each other, protecting each other for a little while, hearts open, exchanging a moment of connection — people who on the streets may have been annoyed at a stranger being so close on the MTR, not minding they're standing side by side because they're joined together by some invisible force that that moment creates.",
     "I've felt it and that's what I keep chasing in everything I write. That's the whole point.",
-    "Afterglow was an internal exploration of my inner world. The upcoming songs are about navigating the messy middle \u2014 in our lives and in the messy external world.",
-    "\u2014 j",
+    "Afterglow was an internal exploration of my inner world. The upcoming songs are about navigating the messy middle — in our lives and in the messy external world.",
+    "— j",
   ],
   zh: [
-    "\u6700\u8fd1\uff0c\u6211\u4e00\u76f4\u5728\u601d\u8003\uff0c\u6b4c\u66f2\u5c0d\u6211\u4f86\u8aaa\u610f\u5473\u8457\u4ec0\u9ebc\u3002",
-    "\u6709\u6642\uff0c\u5b83\u5011\u50cf\u6642\u5149\u81a0\u56ca\uff0c\u628a\u6211\u5e36\u56de\u67d0\u500b\u7279\u5b9a\u7684\u5730\u65b9\u3001\u6c23\u5473\u3001\u77ac\u9593\u2014\u2014\u6bd4\u5982\u9031\u672b\u5750\u5728\u7236\u6bcd\u4e03\u4eba\u8eca\u7684\u5f8c\u5ea7\uff0cGene Kelly \u7684\u300aSingin' in the Rain\u300b\u3001Carole King\u3001Fool's Garden \u7684\u300aLemon Tree\u300b\uff0c\u5230 Bee Gees\uff0c\u5230 Beatles \u7684\u300aStrawberry Fields\u300b\uff0c\u559a\u8d77\u4e86\u90a3\u4e9b\u6211\u7576\u6642\u9084\u6c92\u6709\u8a5e\u5f59\u53bb\u5f62\u5bb9\u7684\u60c5\u611f\u3002\u70ba\u4ec0\u9ebc\u6709\u4e9b\u6b4c\u66f2\u6703\u7acb\u523b\u8b93\u6211\u7522\u751f\u4e00\u7a2e\u6e34\u671b\u7684\u9178\u6f80\uff0c\u800c\u9019\u7a2e\u611f\u89ba\uff0c\u5728\u6211\u5f8c\u4f86\u521d\u5617\u5fc3\u788e\u6642\uff0c\u7adf\u5982\u6b64\u719f\u6089\u3002",
-    "\u6709\u6642\uff0c\u6b4c\u66f2\u662f\u6211\u7684\u9003\u96e2\u2014\u2014\u6216\u8005\u662f\u4e00\u7a2e\u65b9\u5f0f\uff0c\u8b93\u6211\u611f\u89ba\u6211\u6b63\u5728\u5982\u6b64\u89aa\u5bc6\u5730\u7d93\u6b77\u5225\u4eba\u7684\u6545\u4e8b\uff0c\u6700\u7d42\u6211\u5011\u7528\u540c\u6a23\u7684\u6587\u5b57\u548c\u8072\u97f3\u53bb\u8a6e\u91cb\u5b83\u3002\u540c\u6642\uff0c\u5b83\u4e5f\u662f\u63a2\u7d22\u3001\u5192\u96aa\u3001\u53cd\u53db\u7684\u5834\u6240\u3002\u65e2\u662f\u5c6c\u65bc\u6211\u81ea\u5df1\u7684\uff0c\u4e5f\u662f\u53ef\u4ee5\u8207\u6211\u611b\u7684\u4eba\u5206\u4eab\u7684\u2014\u2014\u4e00\u4eba\u4e00\u96bb\u8033\u6a5f\u3002",
-    "\u6211\u4e0b\u4e00\u6279\u4f5c\u54c1\u5927\u591a\u662f\u5728\u6211\u7684\u5973\u5152\u51fa\u751f\u524d\u4e0d\u4e45\u5beb\u7684\u3002\u9019\u500b\u4e16\u754c\uff08\u8001\u5be6\u8aaa\uff0c\u73fe\u5728\u4ecd\u7136\u5982\u6b64\uff09\u771f\u7684\u5f88\u6c89\u91cd\uff0c\u6bcf\u5929\u90fd\u6709\u66f4\u591a\u55a7\u9032\u800c\u4ee4\u4eba\u6050\u61fc\u7684\u6d88\u606f\uff0c\u4e00\u5207\u4f3c\u4e4e\u90fd\u4e0d\u5728\u6211\u7684\u63a7\u5236\u4e4b\u4e2d\u3002",
-    "\u5728\u5e7e\u4e4e\u9677\u5165\u764f\u7660\u7684\u908a\u7de3\uff0c\u6211\u518d\u6b21\u8f49\u5411\u6b4c\u66f2\u8207\u5275\u4f5c\uff0c\u53bb\u6d88\u5316\u9019\u4e9b\u9f90\u5927\u7684\u601d\u7dd2\uff0c\u4e26\u5f97\u51fa\u4e86\u4e00\u500b\u7d50\u8ad6\u2014\u2014\u81f3\u5c11\u76ee\u524d\u662f\u9019\u6a23\uff1a\u5982\u679c\u6211\u7121\u6cd5\u4fee\u5fa9\u5927\u7684\u4e8b\u60c5\uff0c\u6211\u80fd\u505a\u7684\uff0c\u5c31\u662f\u8f49\u5411\u773c\u524d\u90a3\u4e9b\u5c0f\u7684\u4e8b\u60c5\u3002\u5177\u9ad4\u4f86\u8aaa\uff0c\u662f\u8eab\u908a\u7684\u4eba\uff0c\u662f\u6d3b\u5728\u7576\u4e0b\uff0c\u662f\u770b\u8457\u6a39\u8449\u7531\u7da0\u8b8a\u9ec3\uff0c\u662f\u9078\u64c7\u6211\u771f\u6b63\u80fd\u63a7\u5236\u7684\u611b\u7684\u884c\u52d5\u2014\u2014\u6253\u96fb\u8a71\u7d66\u670b\u53cb\uff0c\u60f3\u5230\u4ed6\u5011\u6642\u50b3\u4e00\u689d\u8a0a\u606f\uff0c\u4e00\u4efd\u7528\u5fc3\u7684\u79ae\u7269\u2026\u2026\u9019\u4e9b\u807d\u8d77\u4f86\u7406\u6240\u7576\u7136\uff0c\u76f4\u5230\u5b83\u5011\u4e0d\u518d\u7406\u6240\u7576\u7136\u3002",
-    "\u9078\u64c7\u4fdd\u6301\u5e0c\u671b\uff0c\u9078\u64c7\u53bb\u611b\uff0c\u5728\u4e00\u500b\u5a01\u8105\u8b93\u4eba\u9ebb\u6728\u3001\u8b93\u4eba\u95dc\u9589\u5fc3\u6254\u7684\u4e16\u754c\u88e1\uff0c\u611f\u89ba\u662f\u6211\u80fd\u505a\u7684\u6700\u597d\u7684\u53cd\u6297\u3002",
-    "\u89c0\u770b\u73fe\u5834\u97f3\u6a02\u6642\uff0c\u9664\u4e86\u898b\u8b49\u85dd\u8853\u5bb6\u5728\u81ea\u5df1\u9818\u57df\u4e2d\u7684\u72c0\u614b\uff0c\u6211\u6700\u559c\u6b61\u7684\uff0c\u662f\u89c0\u5bdf\u53f0\u4e0b\u7684\u89c0\u773e\u2014\u2014\u5305\u62ec\u5728\u6211\u81ea\u5df1\u7684\u6f14\u51fa\u4e2d\u3002\u97f3\u6a02\u80fd\u5728\u4e00\u500b\u7a7a\u9593\u88e1\u505a\u5230\u7684\u4e8b\uff0c\u662f\u6211\u5728\u5176\u4ed6\u5730\u65b9\u5f88\u5c11\u898b\u5230\u7684\u3002",
-    "\u964d\u751f\u4eba\u5f7c\u6b4c\u5531\uff0c\u66ab\u6642\u5b88\u8b77\u8457\u5c0d\u65b9\uff0c\u5fc3\u6254\u654e\u958b\uff0c\u4ea4\u63db\u4e00\u500b\u9023\u7d50\u7684\u77ac\u9593\u2014\u2014\u90a3\u4e9b\u5728\u8857\u4e0a\u53ef\u80fd\u56e0\u70ba\u5730\u9435\u88e1\u964d\u751f\u4eba\u9760\u5f97\u592a\u8fd1\u800c\u611f\u5230\u714c\u71e5\u7684\u4eba\uff0c\u6b64\u523b\u537b\u6beb\u4e0d\u4ecb\u610f\u80a9\u4e26\u80a9\u7ad9\u8457\uff0c\u56e0\u70ba\u4ed6\u5011\u88ab\u90a3\u500b\u77ac\u9593\u6240\u5275\u9020\u7684\u67d0\u7a2e\u7121\u5f62\u529b\u91cf\u9023\u7d50\u5728\u4e00\u8d77\u3002",
-    "\u6211\u611f\u53d7\u904e\u90a3\u7a2e\u529b\u91cf\uff0c\u90a3\u5c31\u662f\u6211\u5728\u6bcf\u9996\u6b4c\u88e1\u4e0d\u65b7\u8ffd\u5bdb\u7684\u6771\u897f\u3002\u9019\u5c31\u662f\u5168\u90e8\u7684\u610f\u7fa9\u6240\u5728\u3002",
-    "\u300aAfterglow\u300b\u662f\u4e00\u6b21\u5c0d\u6211\u5167\u5fc3\u4e16\u754c\u7684\u63a2\u7d22\u3002\u800c\u5373\u5c07\u5230\u4f86\u7684\u6b4c\u66f2\uff0c\u662f\u95dc\u65bc\u5982\u4f55\u5728\u6df7\u4e82\u7684\u4e2d\u9593\u5730\u5e36\u524d\u884c\u2014\u2014\u5728\u6211\u5011\u7684\u751f\u6d3b\u4e2d\uff0c\u4e5f\u5728\u6df7\u4e82\u7684\u5916\u90e8\u4e16\u754c\u4e2d\u3002",
-    "\u2014 j",
+    "最近，我一直在思考，歌曲對我來說意味著什麼。",
+    "有時，它們像時光膠囊，把我帶回某個特定的地方、氣味、瞬間——比如週末坐在父母七人車的後座，Gene Kelly 的《Singin' in the Rain》、Carole King、Fool's Garden 的《Lemon Tree》，到 Bee Gees，到 Beatles 的《Strawberry Fields》，喚起了那些我當時還沒有詞彙去形容的情感。為什麼有些歌曲會立刻讓我產生一種渴望的酸澀，而這種感覺，在我後來初嘗心碎時，竟如此熟悉。",
+    "有時，歌曲是我的逃離——或者是一種方式，讓我感覺我正在如此親密地經歷別人的故事，最終我們用同樣的文字和聲音去詮釋它。同時，它也是探索、冒險、反叛的場所。既是屬於我自己的，也是可以與我感的人分享的——一人一隻耳機。",
+    "我下一批作品大多是在我的女兒出生前不久寫的。這個世界（老實說，現在仍然如此）真的很沉重，每天都有更多喧進而令人恐懼的消息，一切似乎都不在我的控制之中。",
+    "在幾乎陷入癏癠的邊緣，我再次轉向歌曲與創作，去消化這些龐大的思緒，並得出了一個結論——至少目前是這樣：如果我無法修復大的事情，我能做的，就是轉向眼前那些小的事情。具體來說，是身邊的人，是活在當下，是看著樹葉由綠變黃，是選擇我真正能控制的愛的行動——打電話給朋友，想到他們時傳一條訊息，一份用心的禮物……這些聽起來理所當然，直到它們不再理所當然。",
+    "選擇保持希望，選擇去愛，在一個威脅讓人麻木、讓人關閉心扔的世界裡，感覺是我能做的最好的反抗。",
+    "觀看現場音樂時，除了見證藝術家在自己領域中的狀態，我最喜歡的，是觀察台下的觀眾——包括在我自己的演出中。音樂能在一個空間裡做到的事，是我在其他地方很少見到的。",
+    "降生人彼歌唱，暫時守護著對方，心扔敎開，交換一個連結的瞬間——那些在街上可能因為地鐵裡降生人靠得太近而感到煌燥的人，此刻卻毫不介意肩並肩站著，因為他們被那個瞬間所創造的某種無形力量連結在一起。",
+    "我感受過那種力量，那就是我在每首歌裡不斷追寛的東西。這就是全部的意義所在。",
+    "《Afterglow》是一次對我內心世界的探索。而即將到來的歌曲，是關於如何在混亂的中間地帶前行——在我們的生活中，也在混亂的外部世界中。",
+    "— j",
   ],
 };
+
+// ─── Helpers ──────────────────────────────────────────────────────────────────
+
+function addUtm(url) {
+  if (!url) return url;
+  const sep = url.includes("?") ? "&" : "?";
+  return `${url}${sep}utm_source=ipod&utm_medium=web`;
+}
 
 function getAngle(cx, cy, x, y) { return Math.atan2(y - cy, x - cx) * (180 / Math.PI); }
 
@@ -166,6 +184,42 @@ function selectAudio(theme) {
   } catch (e) {}
 }
 
+// ─── Hooks ────────────────────────────────────────────────────────────────────
+
+// Fetches cover art + metadata from Spotify oEmbed (public, no auth)
+function useTrackMeta(spotifyId) {
+  const [meta, setMeta] = useState(null);
+  useEffect(() => {
+    if (!spotifyId) return;
+    setMeta(null);
+    fetch(`https://open.spotify.com/oembed?url=https://open.spotify.com/track/${spotifyId}`)
+      .then(r => r.json())
+      .then(d => setMeta({ title: d.title, artist: d.provider_name || "JOYA", thumb: d.thumbnail_url }))
+      .catch(() => setMeta({ title: null, artist: "JOYA", thumb: null }));
+  }, [spotifyId]);
+  return meta;
+}
+
+// Fetches releases.json and merges with fallback data
+function useReleases() {
+  const [catalogue, setCatalogue] = useState(CATALOGUE_FALLBACK);
+  const [musicMenu, setMusicMenu] = useState(MUSIC_MENU_FALLBACK);
+
+  useEffect(() => {
+    fetch("./releases.json")
+      .then(r => r.json())
+      .then(data => {
+        if (data?.catalogue) setCatalogue(data.catalogue);
+        if (data?.menu) setMusicMenu(data.menu);
+      })
+      .catch(() => {}); // silently fall back to hardcoded data
+  }, []);
+
+  return { catalogue, musicMenu };
+}
+
+// ─── Components ───────────────────────────────────────────────────────────────
+
 function MenuList({ items, idx, T }) {
   return (
     <div style={{ position: "relative", paddingTop: 2, flex: 1, overflow: "hidden" }}>
@@ -193,27 +247,27 @@ function MenuList({ items, idx, T }) {
   );
 }
 
-// Fetches cover art + metadata from Spotify oEmbed (no auth needed, public)
-function useTrackMeta(spotifyId) {
-  const [meta, setMeta] = useState(null);
-  useEffect(() => {
-    if (!spotifyId) return;
-    setMeta(null);
-    const url = `https://open.spotify.com/oembed?url=https://open.spotify.com/track/${spotifyId}`;
-    fetch(url)
-      .then(r => r.json())
-      .then(d => setMeta({ title: d.title, artist: d.provider_name || "JOYA", thumb: d.thumbnail_url }))
-      .catch(() => setMeta({ title: null, artist: "JOYA", thumb: null }));
-  }, [spotifyId]);
-  return meta;
-}
-
 function NowPlaying({ track, T }) {
   const meta = useTrackMeta(track?.spotifyId);
   const [shared, setShared] = useState(false);
+  const hasVideo = !!track?.youtubeId;
+  // Default to video view when a video is available
+  const [showVideo, setShowVideo] = useState(hasVideo);
+
+  // Reset to video view when track changes
+  useEffect(() => { setShowVideo(!!track?.youtubeId); }, [track?.youtubeId]);
+
+  const spotifyUrl = addUtm(`https://open.spotify.com/track/${track?.spotifyId}`);
+  const appleMusicUrl = addUtm(
+    track?.appleMusicUrl ||
+    `https://music.apple.com/search?term=joya+${encodeURIComponent(track?.label || "")}`
+  );
+  const youtubeWatchUrl = track?.youtubeId
+    ? addUtm(`https://youtu.be/${track.youtubeId}`)
+    : null;
 
   async function doShare() {
-    const url = `https://open.spotify.com/track/${track?.spotifyId}`;
+    const url = youtubeWatchUrl || spotifyUrl;
     const text = `listening to ${track?.label} by JOYA`;
     try {
       if (navigator.share) { await navigator.share({ title: "JOYA", text, url }); }
@@ -222,14 +276,49 @@ function NowPlaying({ track, T }) {
     } catch (e) {}
   }
 
-  // Parse title/artist from oEmbed title (format: "Track Name by Artist")
+  // ── Video view ──────────────────────────────────────────────────────────────
+  if (hasVideo && showVideo) {
+    return (
+      <div style={{ flex: 1, display: "flex", flexDirection: "column", overflow: "hidden" }}>
+        {/* YouTube embed fills all available space */}
+        <div style={{ flex: 1, position: "relative", overflow: "hidden", background: "#000" }}>
+          <iframe
+            src={`https://www.youtube.com/embed/${track.youtubeId}?rel=0&modestbranding=1`}
+            style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: "none" }}
+            allowFullScreen
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            title={track.label}
+          />
+        </div>
+        {/* Compact action strip below video */}
+        <div style={{
+          flexShrink: 0, display: "flex", gap: 2, padding: "2px 4px",
+          background: "rgba(0,0,0,0.9)", alignItems: "center",
+        }}>
+          <a href={spotifyUrl} target="_blank" rel="noreferrer"
+            style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", padding: "3px 0", background: "#1DB95420", borderRadius: 3, textDecoration: "none" }}>
+            <span style={{ fontSize: 7, color: "#1DB954", fontFamily: "'DM Mono',monospace", fontWeight: 600 }}>▶ spotify</span>
+          </a>
+          <a href={appleMusicUrl} target="_blank" rel="noreferrer"
+            style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", padding: "3px 0", background: "rgba(255,255,255,0.05)", borderRadius: 3, textDecoration: "none" }}>
+            <span style={{ fontSize: 7, color: "rgba(255,255,255,0.5)", fontFamily: "'DM Mono',monospace" }}> apple music</span>
+          </a>
+          <button onClick={() => setShowVideo(false)}
+            style={{ flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center", padding: "3px 6px", background: "rgba(255,255,255,0.07)", borderRadius: 3, border: "none", cursor: "pointer" }}>
+            <span style={{ fontSize: 7, color: "rgba(255,255,255,0.4)", fontFamily: "'DM Mono',monospace" }}>info ›</span>
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  // ── Info / links view ───────────────────────────────────────────────────────
   const displayTitle = track?.label || "";
-  const displayArtist = "JOYA";
 
   return (
     <div style={{ flex: 1, display: "flex", flexDirection: "column", overflow: "hidden" }}>
       {/* Cover art */}
-      <div style={{ position: "relative", width: "100%", height: 88, flexShrink: 0, overflow: "hidden" }}>
+      <div style={{ position: "relative", width: "100%", height: 80, flexShrink: 0, overflow: "hidden" }}>
         {meta?.thumb ? (
           <img
             src={meta.thumb}
@@ -245,33 +334,48 @@ function NowPlaying({ track, T }) {
             <span style={{ fontSize: 28, opacity: 0.3 }}>♪</span>
           </div>
         )}
-        {/* gradient overlay for text legibility */}
         <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to bottom, transparent 40%, rgba(0,0,0,0.75) 100%)" }} />
-        {/* track info over image */}
         <div style={{ position: "absolute", bottom: 6, left: 8, right: 8 }}>
           <div style={{ fontFamily: "'DM Sans',sans-serif", fontSize: 10, fontWeight: 600, color: "#fff", lineHeight: 1.2, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{displayTitle}</div>
-          <div style={{ fontFamily: "'DM Mono',monospace", fontSize: 7.5, color: "rgba(255,255,255,0.6)", marginTop: 1, letterSpacing: "0.06em" }}>{displayArtist}</div>
+          <div style={{ fontFamily: "'DM Mono',monospace", fontSize: 7.5, color: "rgba(255,255,255,0.6)", marginTop: 1, letterSpacing: "0.06em" }}>JOYA</div>
         </div>
       </div>
 
       {/* Actions */}
-      <div style={{ padding: "6px 6px 4px", display: "flex", flexDirection: "column", gap: 3, flex: 1 }}>
-        {/* Primary CTA */}
-        <a href={`https://open.spotify.com/track/${track?.spotifyId}`} target="_blank" rel="noreferrer"
-          style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 5, padding: "6px 8px", background: "#1DB954", borderRadius: 5, textDecoration: "none" }}>
+      <div style={{ padding: "5px 6px 4px", display: "flex", flexDirection: "column", gap: 3, flex: 1 }}>
+        {/* Watch video CTA — shown when video is available */}
+        {hasVideo && (
+          <button onClick={() => setShowVideo(true)}
+            style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 5, padding: "5px 8px", background: "rgba(255,30,30,0.85)", borderRadius: 5, border: "none", cursor: "pointer", textDecoration: "none" }}>
+            <span style={{ fontSize: 10 }}>▶</span>
+            <span style={{ fontSize: 8, color: "#fff", fontFamily: "'DM Mono',monospace", letterSpacing: "0.06em", fontWeight: 600 }}>watch music video</span>
+          </button>
+        )}
+
+        {/* Spotify */}
+        <a href={spotifyUrl} target="_blank" rel="noreferrer"
+          style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 5, padding: hasVideo ? "4px 8px" : "6px 8px", background: "#1DB954", borderRadius: 5, textDecoration: "none" }}>
           <span style={{ fontSize: 11 }}>▶</span>
           <span style={{ fontSize: 8.5, color: "#fff", fontFamily: "'DM Mono',monospace", letterSpacing: "0.06em", fontWeight: 600 }}>play on spotify</span>
         </a>
 
-        {/* Secondary links */}
-        <a href="https://music.apple.com/search#q=joya" target="_blank" rel="noreferrer"
+        {/* Apple Music */}
+        <a href={appleMusicUrl} target="_blank" rel="noreferrer"
           style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "4px", background: "rgba(255,255,255,0.06)", borderRadius: 4, textDecoration: "none" }}>
           <span style={{ fontSize: 7.5, color: "rgba(255,255,255,0.45)", fontFamily: "'DM Mono',monospace" }}>open in apple music ↗</span>
         </a>
 
-        {/* Follow + Share row */}
-        <div style={{ display: "flex", gap: 3, marginTop: 1 }}>
-          <a href="https://play.sheisjoya.com/now" target="_blank" rel="noreferrer"
+        {/* YouTube watch link (when video exists) */}
+        {hasVideo && youtubeWatchUrl && (
+          <a href={youtubeWatchUrl} target="_blank" rel="noreferrer"
+            style={{ display: "flex", alignItems: "center", justifyContent: "center", padding: "4px", background: "rgba(255,255,255,0.04)", borderRadius: 4, textDecoration: "none" }}>
+            <span style={{ fontSize: 7.5, color: "rgba(255,255,255,0.35)", fontFamily: "'DM Mono',monospace" }}>watch on youtube ↗</span>
+          </a>
+        )}
+
+        {/* Follow + Share */}
+        <div style={{ display: "flex", gap: 3, marginTop: hasVideo ? 0 : 1 }}>
+          <a href={addUtm("https://play.sheisjoya.com/now")} target="_blank" rel="noreferrer"
             style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", padding: "4px", background: `${T.screenTint}33`, borderRadius: 4, textDecoration: "none" }}>
             <span style={{ fontSize: 7.5, color: T.screenTint, fontFamily: "'DM Mono',monospace", fontWeight: 600 }}>+ follow joya</span>
           </a>
@@ -285,10 +389,14 @@ function NowPlaying({ track, T }) {
   );
 }
 
+// ─── Main App ─────────────────────────────────────────────────────────────────
+
 export default function JoyaIPod() {
   const [themeName, setThemeName] = useState("silver");
   const T = THEMES[themeName];
   const [era03Unlocked] = useState(() => new URLSearchParams(window.location.search).get("era03") === "unlocked");
+
+  const { catalogue, musicMenu } = useReleases();
 
   const nav = useRef({ view: "main", history: [], idx: 0, albumKey: null });
   const [, rerender] = useState(0);
@@ -310,9 +418,9 @@ export default function JoyaIPod() {
       { label: "Music", to: "music" },
       { label: "Follow Joya", to: "follow" },
     ];
-    if (view === "music") return MUSIC_MENU.map(m => ({ label: m.label, to: "album", albumKey: m.key }));
+    if (view === "music") return musicMenu.map(m => ({ label: m.label, to: "album", albumKey: m.key }));
     if (view === "album") {
-      const album = CATALOGUE[nav.current.albumKey];
+      const album = catalogue[nav.current.albumKey];
       if (!album) return [];
       if (album.locked && !era03Unlocked) return [
         { label: "Coming 2026", locked: true, noop: true },
@@ -323,7 +431,7 @@ export default function JoyaIPod() {
     }
     if (view === "follow") return [
       { label: "Follow on Spotify", sub: "spotify.com", url: "https://open.spotify.com/artist/0eVN99QzrUY98uCiqa3vcu" },
-      { label: "Follow on Apple Music", sub: "music.apple", url: "https://play.sheisjoya.com/now" },
+      { label: "Follow on Apple Music", sub: "music.apple", url: "https://music.apple.com/us/artist/joya/82430926" },
       { label: "Follow on YouTube", sub: "youtube.com", url: "https://youtube.com/@sheisjoya" },
       { label: "Follow on Instagram", sub: "@sheisjoya", url: "https://instagram.com/sheisjoya" },
       { label: "All platforms", sub: "sheisjoya.com", url: "https://play.sheisjoya.com/now" },
@@ -333,7 +441,7 @@ export default function JoyaIPod() {
 
   function screenTitle() {
     const { view, albumKey } = nav.current;
-    if (view === "album" && albumKey) return (CATALOGUE[albumKey]?.label || "").toUpperCase().slice(0, 18);
+    if (view === "album" && albumKey) return (catalogue[albumKey]?.label || "").toUpperCase().slice(0, 18);
     return { main: "JOYA", words: "FROM JOYA", music: "MUSIC", follow: "FOLLOW JOYA", nowplaying: "NOW PLAYING" }[view] || "JOYA";
   }
 
@@ -374,7 +482,7 @@ export default function JoyaIPod() {
     const menu = getMenu(view);
     const item = menu[idx];
     if (!item || item.noop) return;
-    if (item.url) { selectAudio(themeName); window.open(item.url, "_blank"); return; }
+    if (item.url) { selectAudio(themeName); window.open(addUtm(item.url), "_blank"); return; }
     if (item.track) {
       selectAudio(themeName);
       setTrack(item.trackData);
@@ -405,7 +513,7 @@ export default function JoyaIPod() {
     };
     window.addEventListener("keydown", h);
     return () => window.removeEventListener("keydown", h);
-  }, [themeName, shuffled]);
+  }, [themeName, shuffled, catalogue, musicMenu]);
 
   function onPD(e) {
     if (!wheelRef.current) return;
@@ -489,11 +597,11 @@ export default function JoyaIPod() {
                   {view === "words" && (
                     <button onClick={() => setLang(l => l === "en" ? "zh" : "en")}
                       style={{ fontFamily: "'DM Mono',monospace", fontSize: 6.5, color: T.screenTint, background: `${T.screenTint}22`, border: "none", borderRadius: 3, padding: "1px 4px", cursor: "pointer" }}>
-                      {lang === "en" ? "\u4e2d\u6587" : "EN"}
+                      {lang === "en" ? "中文" : "EN"}
                     </button>
                   )}
                   {view === "album" && shuffled && (
-                    <span style={{ fontFamily: "'DM Mono',monospace", fontSize: 6.5, color: T.screenTint }}>\u21c4</span>
+                    <span style={{ fontFamily: "'DM Mono',monospace", fontSize: 6.5, color: T.screenTint }}>⇄</span>
                   )}
                   <div style={{ display: "flex", gap: 2, alignItems: "center" }}>
                     {[1, 1, 1, 0.4].map((o, i) => <div key={i} style={{ width: 2.5, height: 3 + i * 1.5, background: `rgba(255,255,255,${o * 0.65})`, borderRadius: 0.5 }} />)}
@@ -523,9 +631,9 @@ export default function JoyaIPod() {
                         lineHeight: 1.8, marginBottom: 7, marginTop: 0,
                       }}>{p}</p>
                     ))}
-                    <a href="https://sheisjoya.substack.com" target="_blank" rel="noreferrer"
+                    <a href={addUtm("https://sheisjoya.substack.com")} target="_blank" rel="noreferrer"
                       style={{ display: "flex", alignItems: "center", gap: 4, padding: "5px 6px", background: `${T.screenTint}15`, borderRadius: 4, marginTop: 4 }}>
-                      <span style={{ fontFamily: "'DM Mono',monospace", fontSize: 7, color: T.screenTint, letterSpacing: "0.05em" }}>read more on substack \u2197</span>
+                      <span style={{ fontFamily: "'DM Mono',monospace", fontSize: 7, color: T.screenTint, letterSpacing: "0.05em" }}>read more on substack ↗</span>
                     </a>
                   </div>
                 </div>
@@ -540,9 +648,9 @@ export default function JoyaIPod() {
             style={{ width: 210, height: 210, borderRadius: "50%", background: T.wheelBg, boxShadow: `inset 3px 3px 8px ${T.wheelShad},inset -3px -3px 8px ${T.wheelLight},0 1px 3px rgba(0,0,0,0.15)`, display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer", touchAction: "none", position: "relative" }}>
             {[
               { t: "MENU", s: { top: 13, left: "50%", transform: "translateX(-50%)", fontSize: 8.5 } },
-              { t: "\u25b6\u25b6", s: { bottom: 13, left: "50%", transform: "translateX(-50%)", fontSize: 11 } },
-              { t: "\u25c0\u25c0", s: { left: 15, top: "50%", transform: "translateY(-50%)", fontSize: 11 } },
-              { t: "\u25b6", s: { right: 17, top: "50%", transform: "translateY(-50%)", fontSize: 13 } },
+              { t: "▶▶", s: { bottom: 13, left: "50%", transform: "translateX(-50%)", fontSize: 11 } },
+              { t: "◀◀", s: { left: 15, top: "50%", transform: "translateY(-50%)", fontSize: 11 } },
+              { t: "▶", s: { right: 17, top: "50%", transform: "translateY(-50%)", fontSize: 13 } },
             ].map(({ t, s }) => (
               <span key={t} style={{ position: "absolute", fontFamily: "'DM Mono',monospace", fontWeight: 600, color: T.labelColor, pointerEvents: "none", ...s }}>{t}</span>
             ))}
@@ -588,7 +696,7 @@ export default function JoyaIPod() {
       </div>
       <div style={{ marginTop: 7, fontFamily: "'DM Mono',monospace", fontSize: 9, color: "rgba(0,0,0,0.25)", letterSpacing: "0.08em" }}>{THEMES[themeName].name.toLowerCase()}</div>
       <div style={{ marginTop: 10, fontFamily: "'DM Mono',monospace", fontSize: 8, color: "rgba(0,0,0,0.18)", letterSpacing: "0.04em", textAlign: "center", lineHeight: 1.6 }}>
-        \u2191\u2193 scroll \u00b7 enter select \u00b7 esc back<br />\u2190 swipe back \u00b7 hold center to shuffle
+        ↑↓ scroll · enter select · esc back<br />← swipe back · hold center to shuffle
       </div>
     </div>
   );
