@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "menu": [
+    { "label": "Good Stuff", "key": "goodstuff" },
+    { "label": "what if it all works out?", "key": "era03" },
+    { "label": "Live at PizzaExpress", "key": "live" },
+    { "label": "Live at Soho House", "key": "livesoho" },
+    { "label": "AFTERGLOW EP", "key": "afterglowEP" },
+    { "label": "Wicked Game", "key": "wickedgame" },
+    { "label": "Singles · 2024", "key": "singles2024" },
+    { "label": "She Is Joya EP", "key": "sheisJoya" },
+    { "label": "Early Singles", "key": "early" }
+  ],
+  "catalogue": {
+    "goodstuff": {
+      "label": "Good Stuff",
+      "subtitle": "Single · 2026",
+      "youtubeId": "9LQPA11jLzY",
+      "tracks": [
+        {
+          "label": "Good Stuff",
+          "spotifyId": "5ljUNyhVQtSjJFAjFtrKnf",
+          "youtubeId": "9LQPA11jLzY",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+good+stuff",
+          "duration": ""
+        }
+      ]
+    },
+    "era03": {
+      "label": "what if it all works out?",
+      "subtitle": "EP · coming 2026",
+      "locked": true,
+      "tracks": []
+    },
+    "live": {
+      "label": "Live at PizzaExpress London",
+      "subtitle": "Single · 2026",
+      "tracks": [
+        {
+          "label": "Fireflies (Live)",
+          "spotifyId": "4TNhEYVS89TphrTHUvfD6F",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+fireflies+live",
+          "duration": "3:21"
+        },
+        {
+          "label": "Like Snow (Live)",
+          "spotifyId": "2brm5Ih3N8ovReUAtQfEBh",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+like+snow+live",
+          "duration": "2:57"
+        }
+      ]
+    },
+    "livesoho": {
+      "label": "Live at Soho House",
+      "subtitle": "Single",
+      "tracks": [
+        {
+          "label": "Apocalypse Love Song (Live)",
+          "spotifyId": "7w83fUZQN3dJG9nIblBoUJ",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+apocalypse+love+song+live",
+          "duration": ""
+        },
+        {
+          "label": "Young Folks (Live)",
+          "spotifyId": "4UmzoCOf58mrvQsEol3sP2",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+young+folks+live",
+          "duration": ""
+        }
+      ]
+    },
+    "wickedgame": {
+      "label": "Wicked Game",
+      "subtitle": "Single · 2025",
+      "tracks": [
+        {
+          "label": "Wicked Game",
+          "spotifyId": "5BXIqNb33yb1IiPvmNYvV8",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+wicked+game",
+          "duration": "2:31"
+        }
+      ]
+    },
+    "afterglowEP": {
+      "label": "AFTERGLOW EP",
+      "subtitle": "EP · 2025 · 6 songs",
+      "tracks": [
+        {
+          "label": "Afterglow",
+          "spotifyId": "6OrqRp6l8Yx9iNeTWa2Br5",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+afterglow",
+          "duration": "2:08"
+        },
+        {
+          "label": "In Between",
+          "spotifyId": "5S2UwSvHyy82XA6KdhnPSa",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+in+between",
+          "duration": "2:13"
+        },
+        {
+          "label": "wish u the best (voice memo)",
+          "spotifyId": "38Ad2oOCOwawMSDz5woff1",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+wish+u+the+best",
+          "duration": "1:00"
+        },
+        {
+          "label": "Inertia",
+          "spotifyId": "5i2ebk1q837ky2fawuM5Ce",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+inertia",
+          "duration": "1:10"
+        },
+        {
+          "label": "Strings Attached",
+          "spotifyId": "3PxBAVoKrF3SwAQqEvzgHC",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+strings+attached",
+          "duration": "2:58"
+        },
+        {
+          "label": "Like Snow",
+          "spotifyId": "2mYgPULx9QgpxT8FQCUPCx",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+like+snow",
+          "duration": "2:51"
+        }
+      ]
+    },
+    "singles2024": {
+      "label": "Singles · 2024",
+      "subtitle": "Birds of a Feather, Fireflies + more",
+      "tracks": [
+        {
+          "label": "Birds of a Feather",
+          "spotifyId": "4DG3IzN5U3inciYBjO2bms",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+birds+of+a+feather",
+          "duration": "2:15"
+        },
+        {
+          "label": "Fireflies",
+          "spotifyId": "26BGPHSmjchqcViaelHuJj",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+fireflies",
+          "duration": "3:10"
+        },
+        {
+          "label": "For What It's Worth (Mengzy Remix)",
+          "spotifyId": "1tQhIopGmBgRSIYBc2a1gm",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+for+what+its+worth+remix",
+          "duration": "3:28"
+        },
+        {
+          "label": "Confetti",
+          "spotifyId": "1gdGrigcX8XMqs0mIYsxTo",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+confetti",
+          "duration": "1:57"
+        },
+        {
+          "label": "In Between",
+          "spotifyId": "46HV59uHgPKBntPWvVIQdZ",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+in+between",
+          "duration": "2:13"
+        },
+        {
+          "label": "沉積岩",
+          "spotifyId": "7abzorNnx5iI2r4Q7Ash9V",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+sedimentary+rock",
+          "duration": "3:33"
+        },
+        {
+          "label": "Strings Attached",
+          "spotifyId": "6IMAEIoIOnQX5j5YXyRpaX",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+strings+attached",
+          "duration": "2:58"
+        },
+        {
+          "label": "Let's Stay In",
+          "spotifyId": "4ez32AQQjqjw4F1hItmqA0",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+lets+stay+in",
+          "duration": "2:30"
+        },
+        {
+          "label": "Like Snow",
+          "spotifyId": "2mYgPULx9QgpxT8FQCUPCx",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+like+snow",
+          "duration": "2:51"
+        },
+        {
+          "label": "Credit",
+          "spotifyId": "4Q8t1HBOX9lb8QQRcoGK1l",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+credit",
+          "duration": "2:41"
+        },
+        {
+          "label": "For What It's Worth",
+          "spotifyId": "31hXMEaAU9fZy21oKRzP7H",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+for+what+its+worth",
+          "duration": "4:10"
+        },
+        {
+          "label": "If Ever She Goes",
+          "spotifyId": "1HJWrsYjZFE27z16TVgoBb",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+if+ever+she+goes",
+          "duration": "3:50"
+        },
+        {
+          "label": "It's Starting to Rain",
+          "spotifyId": "0EwaVbFSx9crgupRCW5ybI",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+its+starting+to+rain",
+          "duration": "1:33"
+        },
+        {
+          "label": "Lost Boy, Lost City",
+          "spotifyId": "2rb8Kwb5bD5uqbdDL1xSd1",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+lost+boy+lost+city",
+          "duration": "2:23"
+        }
+      ]
+    },
+    "sheisJoya": {
+      "label": "She Is Joya",
+      "subtitle": "EP · 2023 · 6 songs",
+      "tracks": [
+        {
+          "label": "Credit",
+          "spotifyId": "62KkYxRI9GVPQRklRPL6Gn",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+credit",
+          "duration": "2:41"
+        },
+        {
+          "label": "Lost Boy, Lost City",
+          "spotifyId": "1Aghtva82124tKNSphTfAE",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+lost+boy+lost+city",
+          "duration": "2:23"
+        },
+        {
+          "label": "It's Starting to Rain",
+          "spotifyId": "2R83ZhASdX7JKHICV77ghf",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+its+starting+to+rain",
+          "duration": "1:33"
+        },
+        {
+          "label": "If Ever She Goes",
+          "spotifyId": "5rQpGHAgk4UPzFRPnLwrrv",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+if+ever+she+goes",
+          "duration": "3:50"
+        },
+        {
+          "label": "For What It's Worth",
+          "spotifyId": "6IjpcPaQ6tn0RbhekWCuqy",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+for+what+its+worth",
+          "duration": "4:10"
+        },
+        {
+          "label": "The Villain",
+          "spotifyId": "6SPwG3tIxVJG9DffsfAnaS",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+the+villain",
+          "duration": "2:23"
+        }
+      ]
+    },
+    "early": {
+      "label": "Early Singles",
+      "subtitle": "2020–2023",
+      "tracks": [
+        {
+          "label": "Waltz with Me This Christmas",
+          "spotifyId": "5E99m7fKExWEE5Tprt2CoG",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+waltz+with+me+this+christmas",
+          "duration": "3:06"
+        },
+        {
+          "label": "Put Me at Ease",
+          "spotifyId": "0Bgi0LKfXBTZ6E1iq77znw",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+put+me+at+ease",
+          "duration": "3:16"
+        },
+        {
+          "label": "Raindrops on Roses",
+          "spotifyId": "5lb8t5neiIY8u9SAfNSLxU",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+raindrops+on+roses",
+          "duration": "5:30"
+        },
+        {
+          "label": "Strongest",
+          "spotifyId": "0nWI4hmKSV2GQgx68hn8yO",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+strongest",
+          "duration": "4:00"
+        },
+        {
+          "label": "Some Things",
+          "spotifyId": "3Am13LpMMRULWk6DOHgSWq",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+some+things",
+          "duration": "3:41"
+        },
+        {
+          "label": "Inevitable",
+          "spotifyId": "2gzzBxirdE7ZSepACyRyB4",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+inevitable",
+          "duration": "3:21"
+        },
+        {
+          "label": "I Have Seen the Future (World Oceans Day)",
+          "spotifyId": "5EmkvpSpY46lfsmzmzGVXs",
+          "appleMusicUrl": "https://music.apple.com/search?term=joya+i+have+seen+the+future",
+          "duration": ""
+        }
+      ]
+    }
+  }
+}
