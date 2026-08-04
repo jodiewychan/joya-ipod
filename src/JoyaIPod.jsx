@@ -24,6 +24,19 @@ const THEMES = {
 // ─── Static fallback catalogue (kept in sync with releases.json) ─────────────
 // To add a new release: update public/releases.json AND add it here as fallback.
 const CATALOGUE_FALLBACK = {
+  holdonholdon: {
+    label: "hold on, hold on", subtitle: "Single · 2026",
+    tracks: [
+      { label: "hold on, hold on", spotifyId: "1TbP7GUO4DdTDHW9VWXEuH", appleMusicUrl: "https://music.apple.com/search?term=joya+hold+on+hold+on", duration: "" },
+    ],
+  },
+  lemons: {
+    label: "lemons", subtitle: "Single · 2026",
+    youtubeId: "n2a9CSKgvsc",
+    tracks: [
+      { label: "lemons", spotifyId: "32GgQmuBSuHrYc0XNvfv0v", youtubeId: "n2a9CSKgvsc", appleMusicUrl: "https://music.apple.com/search?term=joya+lemons", duration: "" },
+    ],
+  },
   goodstuff: {
     label: "Good stuff", subtitle: "Single · 2026",
     youtubeId: "9LQPA11jLzY",
@@ -106,6 +119,8 @@ const CATALOGUE_FALLBACK = {
 };
 
 const MUSIC_MENU_FALLBACK = [
+  { label: "hold on, hold on", key: "holdonholdon" },
+  { label: "lemons", key: "lemons" },
   { label: "Good stuff", key: "goodstuff" },
   { label: "what if it all works out?", key: "era03" },
   { label: "Live at PizzaExpress", key: "live" },
